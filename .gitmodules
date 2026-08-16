@@ -1,0 +1,3 @@
+[submodule "Services/docker/adguardhome"]
+	path = Services/docker/adguardhome
+	url = https://github.com/Fufs/adguardhome-stack
