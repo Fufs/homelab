@@ -1,3 +1,6 @@
 [submodule "Services/docker/adguardhome"]
 	path = Services/docker/adguardhome
 	url = https://github.com/Fufs/adguardhome-stack
+[submodule "Services/docker/nextcloud-aio"]
+	path = Services/docker/nextcloud-aio
+	url = https://github.com/Fufs/nextcloud-aio-stack
