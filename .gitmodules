@@ -6,3 +6,7 @@
 	path = Services/docker/nextcloud-aio
 	url = https://github.com/Fufs/nextcloud-aio-stack
 	branch = main
+[submodule "Services/docker/vaultwarden"]
+	path = Services/docker/vaultwarden
+	url = https://github.com/Fufs/vaultwarden-stack
+	branch = main
