@@ -4,15 +4,28 @@ global:
 
 entryPoints:
   http:
-    address: 0.0.0.0:80
+    address: ":80"
     http:
       redirections:
         entryPoint:
           to: https
           scheme: https
-
   https:
-    address: 0.0.0.0:443
+    address: ":443"
+
+  ts_http:
+    address: ":8080"
+    proxyProtocol:
+      trustedIPs: ["172.30.0.0/29"]
+    http:
+      redirections:
+        entryPoint:
+          to: https
+          scheme: https
+  ts_https:
+    address: ":8443"
+    proxyProtocol:
+      trustedIPs: ["172.30.0.0/29"]
 
 certificatesResolvers:
   # Example Resolver

@@ -10,3 +10,6 @@
 	path = Services/docker/vaultwarden
 	url = https://github.com/Fufs/vaultwarden-stack
 	branch = main
+[submodule "Services/docker/tailscale"]
+	path = Services/docker/tailscale
+	url = https://github.com/Fufs/tailscale-stack
